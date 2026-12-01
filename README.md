@@ -25,6 +25,7 @@ Software developer focused on **web, Android and data-driven applications**, wit
 ## 🚀 Featured projects
 
 - **[ViveroGest](https://github.com/npm-cut/ViveroGest)**: Android app (Kotlin, Firebase Auth and Firestore) for inventory, sales and reporting in a plant nursery, with role-based access and account approval.
+- **[library-microservices](https://github.com/npm-cut/library-microservices)**: library management system built as six ASP.NET Core microservices (.NET 10, SQL Server, JWT, Docker Compose) with a React client.
 
 ## 📫 Let's connect
 
