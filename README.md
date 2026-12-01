@@ -22,6 +22,10 @@ Software developer focused on **web, Android and data-driven applications**, wit
 - Git with small, descriptive commits
 - Readable code with clear documentation
 
+## 🚀 Featured projects
+
+- **[ViveroGest](https://github.com/npm-cut/ViveroGest)**: Android app (Kotlin, Firebase Auth and Firestore) for inventory, sales and reporting in a plant nursery, with role-based access and account approval.
+
 ## 📫 Let's connect
 
 Open to collaborations and opportunities in web, Android and data projects. You can reach me at the email listed on my profile.
