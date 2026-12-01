@@ -1,0 +1,27 @@
+# Hi, I'm cut 👋
+
+Software developer focused on **web, Android and data-driven applications**, with a solid foundation in relational databases and object-oriented design. I care about clean code, clear documentation and building things end to end.
+
+## 🧭 Focus areas
+
+- **Web development**: front end and back end
+- **Android development**: native apps in Kotlin and Java with Android Studio
+- **Databases**: relational design, SQL Server, data modeling
+- **Object-oriented design**: UML, design patterns, clean architecture
+- **Data & Business Intelligence**: ETL, dashboards, analysis
+
+## 🧰 Tech stack
+
+- **Languages:** C#, Java, Kotlin, Python, JavaScript, HTML, CSS
+- **Frameworks & platforms:** .NET, Android
+- **Databases:** SQL Server, Firebase
+- **Tools:** Git, GitHub, Android Studio
+
+## ⚙️ How I work
+
+- Git with small, descriptive commits
+- Readable code with clear documentation
+
+## 📫 Let's connect
+
+Open to collaborations and opportunities in web, Android and data projects. You can reach me at the email listed on my profile.
